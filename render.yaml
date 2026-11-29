@@ -17,6 +17,8 @@ services:
         sync: false
       - key: MONGO_URL
         sync: false
+      - key: BRAPI_TOKEN
+        sync: false
       - key: MONGO_BANCO
         value: finbot
       - key: LANGFUSE_PUBLIC_KEY
