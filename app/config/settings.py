@@ -36,6 +36,8 @@ class Settings(BaseSettings):
     # Dados de mercado
     brapi_token: SecretStr | None = None
     max_passos_agente: int = 5
+    # RAG
+    rag_modo: Literal["tfidf", "embeddings"] = "tfidf"
 
     @property
     def modelo(self) -> str:
